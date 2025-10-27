@@ -18,6 +18,12 @@ namespace ProyectoVehiculosMVC
             vehiculoController.ActualizarVehiculo(new Models.Moto(2, "Moto Deportiva", "Yamaha", "R1", 2020, 998));
 
             vehiculoController.TraerTodos();
+
+            vehiculoController.EliminarVehiculo(3);
+
+            Console.WriteLine("listado luego de la eliminacion");
+
+            vehiculoController.TraerTodos();
         }
     }
 }

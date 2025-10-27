@@ -23,8 +23,6 @@ namespace ProyectoVehiculosMVC.Models
         {
             this.cantidadPuertas = cantidadPuertas;
         }
-       
-
 
         public override string MostrarInfo()
         {
